@@ -1,6 +1,6 @@
 # foxapis-warn-tracker
 
-A one-file Python command line tool that lists recent US layoff (WARN) notices for one state, prints them, and can save them to CSV. It uses the [FoxAPIs](https://foxapis.com) API. Standard library only.
+A one-file Python command line tool that lists recent US layoff (WARN) notices for one state, prints them, and can save them to CSV. It uses the [FoxAPIs](https://foxapis.com?ref=starter-warn-tracker) API. Standard library only.
 
 ## What it prints
 
@@ -24,17 +24,17 @@ export FOXAPIS_KEY=fxp_...            # Windows PowerShell: $env:FOXAPIS_KEY = "
 python warn_tracker.py --state CA --days 30 --csv ca-warn.csv
 ```
 
-A key starts with `fxp_`. Create one, no card, at <https://foxapis.com/trial>. The key is read from the environment and is never written anywhere. Do not commit it.
+A key starts with `fxp_`. Create one, no card, at <https://foxapis.com/trial?ref=starter-warn-tracker>. The key is read from the environment and is never written anywhere. Do not commit it.
 
 Options: `--state` (two letters), `--days`, `--limit` (rows, default 10), `--min-employees`, `--csv FILE`.
 
 ## Good to know
 
 - These are counts of notices, not of companies, and not a national total. A company can file several notices.
-- Each call is charged in credits (what a call costs: <https://foxapis.com/pricing>); a call that returns nothing is not charged.
+- Each call is charged in credits (what a call costs: <https://foxapis.com/pricing?ref=starter-warn-tracker>); a call that returns nothing is not charged.
 - If Python reports an expired certificate on your machine, `pip install certifi`: the tool uses it when it is installed.
-- Status codes and when a call is charged: <https://foxapis.com/docs/errors-and-limits>
+- Status codes and when a call is charged: <https://foxapis.com/docs/errors-and-limits?ref=starter-warn-tracker>
 
 ## License
 
-MIT. Data from [FoxAPIs](https://foxapis.com), read from each state's own public WARN list; this project is not affiliated with any state agency.
+MIT. Data from [FoxAPIs](https://foxapis.com?ref=starter-warn-tracker), read from each state's own public WARN list; this project is not affiliated with any state agency.
