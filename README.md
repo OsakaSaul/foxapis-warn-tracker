@@ -38,3 +38,7 @@ Options: `--state` (two letters), `--days`, `--limit` (rows, default 10), `--min
 ## License
 
 MIT. Data from [FoxAPIs](https://foxapis.com?ref=starter-warn-tracker), read from each state's own public WARN list; this project is not affiliated with any state agency.
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
